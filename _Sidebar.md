@@ -1,2 +1,2 @@
 - [Home](https://github.com/Arturace/Toot/wiki/Home)
-- [Usage- Workflow](https://github.com/Arturace/Toot/wiki/Workflow)
+- [Usage- Workflow](https://github.com/Arturace/Toot/wiki/Usage---Workflow)
