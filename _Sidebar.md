@@ -1,5 +1,5 @@
-[Home](https://github.com/Arturace/Toot/wiki/Home)
-
-[Usage](https://github.com/Arturace/Toot/wiki/Usage)
-
-[Workflow](https://github.com/Arturace/Toot/wiki/Workflow)
+<ul>
+<li>[Home](https://github.com/Arturace/Toot/wiki/Home)</li>
+<li>[Usage](https://github.com/Arturace/Toot/wiki/Usage)</li>
+<li>[Workflow](https://github.com/Arturace/Toot/wiki/Workflow)</li>
+</ul>
